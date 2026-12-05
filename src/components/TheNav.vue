@@ -1,9 +1,9 @@
 <template>
   <nav class="navbar bg-dark border-bottom border-body navbar-expand-lg" data-bs-theme="dark">
     <div class="container-fluid px-5 w-100 d-lg-flex justify-content-lg-between">
-      <div class="d-flex text-light d-none d-md-block">
+      <div class="text-light d-none d-md-flex " >
         <p class="m-0">تماس باما</p>
-        <img src="/img/phone.svg" alt="">
+       <img src="/img/phone.svg" alt="">
       </div>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
               aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
@@ -15,7 +15,7 @@
             <a class="nav-link active" aria-current="page" href="#">خانه</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="#">محصولات</a>
+            <a class="nav-link" href="/products">محصولات</a>
           </li>
           <li class="nav-item">
             <a class="nav-link" href="#">درباره ما</a>

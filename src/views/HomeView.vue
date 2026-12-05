@@ -50,7 +50,6 @@
 
 <script>
 
-import {onMounted, ref} from "vue";
 import Faq from '@/components/Faq.vue'
 import Articles from '@/components/Articles.vue'
 
@@ -58,7 +57,6 @@ export default {
   name: 'HomeView',
   components: {Faq, Articles},
   setup() {
-
     return {}
   }
 }
