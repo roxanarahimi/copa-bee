@@ -90,6 +90,11 @@ body {
     background-size: 100% 100% !important;
 }
 
+@media (min-width: 700px) {
+    .h100{
+        height: 100% !important;
+    }
+}
 @media (max-width: 700px) {
     .footerbg {
         background: url("/img/footerbgM.png") center top no-repeat !important;
@@ -273,9 +278,24 @@ body {
 .w-max-content{
     width: max-content;
 }
+.fs-20{
+    font-size: 20px;
+}
 .fs-22{
     font-size: 22px;
 }
 .fs-24{
     font-size: 24px;
+}
+.fs-26{
+    font-size: 26px;
+}
+.fs-29{
+    font-size: 29px;
+}
+.text-justify{
+    text-align: justify !important;
+}
+.h-i{
+height: inherit !important;
 }

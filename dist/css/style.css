@@ -1,7 +1,7 @@
 body, html {
     max-width: 1535px;
     margin: 0 auto;
-    font-family: Vazir !important;
+    font-family: IranSans !important;
     direction: rtl !important;
     text-align: right !important;
     scroll-behavior: smooth !important;
@@ -11,7 +11,7 @@ body, html {
 
 * {
     transition: all 1s ease !important;
-    cursor: none !important;
+    /*cursor: none !important;*/
 }
 
 body {
@@ -90,6 +90,11 @@ body {
     background-size: 100% 100% !important;
 }
 
+@media (min-width: 700px) {
+    .h100{
+        height: 100% !important;
+    }
+}
 @media (max-width: 700px) {
     .footerbg {
         background: url("/img/footerbgM.png") center top no-repeat !important;
@@ -152,23 +157,23 @@ body {
     overflow: hidden;
 }
 
-.cursor-shadow {
-    position: absolute;
-    width: 40px;
-    height: 40px;
-    border: 3px solid rgba(255, 128, 0, 0.01);
-    border-radius: 50%;
-    background-color: rgba(255, 128, 0, 1);
-    background-image: url("/img/arrow.svg");
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: cover;
-    filter: blur(1px);
-    /*transform: translate(-20%, -20%);*/
-    pointer-events: none;
-    z-index: 20000000000000000;
-    cursor: none !important;
-}
+/*.cursor-shadow {*/
+/*    position: absolute;*/
+/*    width: 40px;*/
+/*    height: 40px;*/
+/*    border: 3px solid rgba(255, 128, 0, 0.01);*/
+/*    border-radius: 50%;*/
+/*    background-color: rgba(255, 128, 0, 1);*/
+/*    background-image: url("/img/arrow.svg");*/
+/*    background-repeat: no-repeat;*/
+/*    background-position: center;*/
+/*    background-size: cover;*/
+/*    filter: blur(1px);*/
+/*    !*transform: translate(-20%, -20%);*!*/
+/*    pointer-events: none;*/
+/*    z-index: 20000000000000000;*/
+/*    cursor: none !important;*/
+/*}*/
 
 .about h1 {
     font-size: 96px;
@@ -246,4 +251,51 @@ body {
 }
 .nav-item{
     text-align: center !important;
+}
+.bg-blue{
+ background-color: #114C5A;
+}
+
+.color-blue{
+ color: #114C5A;
+}
+
+.bg-orange{
+ background-color: #FF9832;
+}
+
+.color-orange{
+ color: #FF9832;
+}
+
+.r-48{
+ border-radius: 48px;
+}
+.top-0-right-0{
+    top:0;
+    right:0;
+}
+.w-max-content{
+    width: max-content;
+}
+.fs-20{
+    font-size: 20px;
+}
+.fs-22{
+    font-size: 22px;
+}
+.fs-24{
+    font-size: 24px;
+}
+.fs-26{
+    font-size: 26px;
+}
+.fs-29{
+    font-size: 29px;
+}
+.text-justify{
+    text-align: justify !important;
+}
+.h-i{
+height: inherit !important;
 }
