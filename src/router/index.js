@@ -19,6 +19,13 @@ const routes = [
     path: '/products',
     name: 'products',
     component: () => import(/* webpackChunkName: "products" */ '../views/Products.vue')
+  },
+  {
+    path: '/product/:id',
+    name: 'product',
+    props:true,
+    params:true,
+    component: () => import(/* webpackChunkName: "product" */ '../views/Product.vue')
   }
 ]
 

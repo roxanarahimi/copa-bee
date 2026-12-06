@@ -264,6 +264,10 @@ body {
  background-color: #FF9832;
 }
 
+.bg-orange-30{
+ background-color: rgba(255, 152, 50, 0.1);
+}
+
 .color-orange{
  color: #FF9832;
 }
@@ -298,4 +302,26 @@ body {
 }
 .h-i{
 height: inherit !important;
+}
+.product-img-box{
+    background: #F6F8F7;
+    border: 1px solid #E3E9E9;
+    box-shadow: 0px 12px 32px rgba(17, 76, 90, 0.0470588);
+    border-radius: 28px;
+}
+.btn-orange{
+    background: #EB7904;
+    border-radius: 12px;
+    padding: 20px;
+    color: white;
+}
+.bg-ggray{
+    background: #F6F8F7;
+    border-radius: 28px;
+}
+.r-28{
+    border-radius: 28px;
+}
+.r-28{
+    border-radius: 28px ;
 }
