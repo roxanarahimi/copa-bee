@@ -251,6 +251,15 @@ body {
 }
 .nav-item{
     text-align: center !important;
+    padding:0 10px;
+    font-size: 13px !important;
+    color: rgba(255, 255, 255, 1) !important;
+}
+.nav-item > a{
+    color: rgba(255, 255, 255, 1) !important;
+}
+.nav-item > .active{
+    color: #FF9832 !important;
 }
 .bg-blue{
  background-color: #114C5A;
@@ -281,6 +290,9 @@ body {
 }
 .w-max-content{
     width: max-content;
+}
+.fs-15{
+    font-size: 15px !important;
 }
 .fs-20{
     font-size: 20px;

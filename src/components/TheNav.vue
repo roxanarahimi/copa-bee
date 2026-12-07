@@ -12,22 +12,22 @@
       <div class="collapse navbar-collapse" id="navbarSupportedContent">
         <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
           <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="#">خانه</a>
+            <a class="nav-link" :class="{'active':$route.path == '/'}" aria-current="page" href="/">خانه</a>
           </li>
           <li class="nav-item">
             <a class="nav-link" href="/products">محصولات</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="#">درباره ما</a>
+            <a class="nav-link" href="/about">درباره ما</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="#">مقالات</a>
+            <a class="nav-link" href="/articles">مقالات</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="#">تازه‌های زنبورداری</a>
+            <a class="nav-link" href="/new">تازه‌های زنبورداری</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="#">سوالات متداول</a>
+            <a class="nav-link" href="/faq">سوالات متداول</a>
           </li>
           <li class="nav-item dropdown">
             <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
