@@ -23,6 +23,16 @@ const routes = [
     props:true,
     params:true,
     component: () => import(/* webpackChunkName: "product" */ '../views/Product.vue')
+  },
+  {
+    path: '/colabs',
+    name: 'colabs',
+    component: () => import(/* webpackChunkName: "colabs" */ '../views/Colabs.vue')
+  },
+  {
+    path: '/contact',
+    name: 'contact',
+    component: () => import(/* webpackChunkName: "contact" */ '../views/Contact.vue')
   }
 ]
 

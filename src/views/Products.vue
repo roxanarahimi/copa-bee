@@ -45,7 +45,7 @@
 
     <div class="row justify-content-center p-0 m-0 my-5">
       <div class="col-4 h-i p-0"  style="margin-left:-50px; z-index:200">
-        <div class="d-grid h100 w-100 px-4"  style=" background-color: white;border-radius: 48px ;box-shadow: 12px 12px 20px rgba(0, 0, 0, 0.1);">
+        <div class="d-grid h100 w-100 px-4 text-box"  style=" ;">
           <div class="align-self-center">
             <h3 class="fs-26 color-orange fw-bold text-center">هر کلنی، همیشه به شهد دسترسی ندارد</h3>
             <p class="m-0 text-justify">کمبود شهد، تغییرات آب‌وهوایی، جابه‌جایی کندوها یا آغاز فصل بهار می‌تواند باعث کاهش منابع غذایی
@@ -89,7 +89,7 @@
     <div class="text-center my-5">
 
       <div class="row justify-content-center mb-3">
-        <div class="col-4" style="background-color: white;border-radius: 48px ;box-shadow: 12px 12px 20px rgba(0, 0, 0, 0.1);">
+        <div class="col-4 text-box" style="">
           <h1>محصـول 1000 گـرمی</h1>
           <p class="m-0">مناسب برای کلنی‌های قوی و کندوهای بیشتر از ۵ قاب</p>
           <div style="background-color: #FF9832;box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.1);border-radius: 48px;color:white; padding: 20px">اطلاعات بیشتر</div>
@@ -103,7 +103,7 @@
         <div class="col-2">
           <img src="/img/pr3.png" class="w-100" alt="">
         </div>
-        <div class="col-4" style="background-color: white;border-radius: 48px ;box-shadow: 12px 12px 20px rgba(0, 0, 0, 0.1);">
+        <div class="col-4 text-box">
           <h1>محصـول 590 گـرمی</h1>
           <p class="m-0">مناسب برای کلنی‌های قوی و کندوهای کمتر از ۵ قاب</p>
           <div style="background-color: #FF9832;box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.1);border-radius: 48px;color:white; padding: 20px">اطلاعات بیشتر</div>

@@ -33,13 +33,10 @@
             <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
               همکاری‌ها
             </a>
-            <ul class="dropdown-menu">
-              <li><a class="dropdown-item" href="#">Action</a></li>
-              <li><a class="dropdown-item" href="#">Another action</a></li>
-              <li>
-                <hr class="dropdown-divider">
-              </li>
-              <li><a class="dropdown-item" href="#">Something else here</a></li>
+            <ul class="dropdown-menu bg-transparent border-0 p-0">
+              <li><a class="dropdown-item bg-orange rounded rounded-pill mb-1  fs-13 text-center" style="width: 100px" href="/colabs">شرکای ما</a></li>
+              <li><a class="dropdown-item bg-orange rounded rounded-pill  fs-13 text-center" style="width: 100px" href="/contact">ارتباط با ما</a></li>
+<!--              <li><hr class="dropdown-divider"></li>-->
             </ul>
           </li>
 
