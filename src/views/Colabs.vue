@@ -97,8 +97,6 @@
       </div>
     </div>
 
-
-
     <div class="text-center p-5 my-5 position-relative">
       <img src="/img/colabframe.png" class="w-100 h-100" alt="">
       <div class="row position-absolute w-100 h-100 top-0-right-0 m-0" style="padding: 50px 60px !important">
@@ -108,7 +106,7 @@
           <div class="w-100 position-absolute top-0-right-0 h-i">
             <div class=" row justify-content-center d-grid h-i">
               <div class="col-9 align-self-center mx-auto ">
-                <h3 class="mb-5"> از آزمایشگاه تا کندو</h3>
+                <h3 class="mb-3 fw-bolder"> از آزمایشگاه تا کندو</h3>
                 <p class="m-0 w-100 text-justify">در کوپابی، توسعه محصول تنها به فرمولاسیون و تولید محدود نمی‌شود. ما باور داریم محصولی که قرار است بخشی از چرخه حیاتی یک کلنی زنبور عسل باشد، باید پیش از ورود به بازار، در مراحل مختلف علمی، فنی و میدانی مورد ارزیابی قرار گیرد.
                   <br>
                   به همین دلیل، مسیر توسعه محصولات کوپابی از مطالعات تحقیقاتی و آزمایش‌های کنترل کیفیت آغاز می‌شود و تا ارزیابی عملکرد محصول در شرایط واقعی زنبورداری ادامه پیدا می‌کند. این رویکرد به ما کمک می‌کند تا اطمینان حاصل کنیم هر محصول، علاوه بر کیفیت و ایمنی، با نیازهای واقعی زنبورداران و کلنی‌های زنبور عسل نیز همخوانی دارد.
@@ -121,7 +119,46 @@
         </div>
       </div>
     </div>
-  </div>
+
+    <div class="text-center p-5 my-5 position-relative">
+    <div class="row justify-content-center">
+      <h3 class="color-orange fw-bolder">اطمینان از کیفیت
+        <img src="/img/beeo.png" alt="">
+      </h3>
+      <h1 class=" fw-bolder">پژوهش و ارزیابی در کوپابی</h1>
+      <div class="col-3 px-3 h-i"><div class=" text-box bg-gray p-5"><h3 class="fw-bold color-orange mb-4">آنالیز ترکیب خوراک</h3><p class="m-0 text-justify fs-19">فرمولاسیون محصولات کوپابی بر پایه بررسی دقیق ترکیبات و کنترل مستمر شاخص‌های کیفی توسعه یافته است. آنالیزهای تخصصی انجام‌شده، امکان ارزیابی ویژگی‌های فیزیکی و شیمیایی محصول را فراهم می‌کنند تا کیفیت و یکنواختی محصول در هر مرحله از تولید حفظ شود.</p></div></div>
+      <div class="col-3 px-3 h-i"><div class=" text-box bg-orange-30 mt-5 p-5"><h3 class="fw-bold color-orange mb-4">مجوزها و تأییدیه‌ها</h3><p class="m-0 text-justify fs-19">محصولات کوپابی مطابق با الزامات و استانداردهای مرتبط تولید و عرضه می‌شوند. دریافت مجوزها و تأییدیه‌های لازم، بخشی از تعهد ما به تولید محصولی قابل اعتماد و منطبق با معیارهای کیفی است.</p></div></div>
+      <div class="col-3 px-3 h-i"><div class=" text-box bg-gray p-5"><h3 class="fw-bold color-orange mb-4">ایمنی و کنترل کیفیت</h3><p class="m-0 text-justify fs-19">کنترل کیفیت در کوپابی تنها به محصول نهایی محدود نمی‌شود. از انتخاب مواد اولیه تا فرآیند تولید، بسته‌بندی و نگهداری، تمامی مراحل تحت پایش و کنترل قرار دارند تا محصولی ایمن، پایدار و سازگار با نیازهای تغذیه‌ای زنبور عسل ارائه شود.</p></div></div>
+    </div>
+    </div>
+
+
+    <div class="text-center p-5 my-5 ">
+      <div class="row d-flex p-0 m-0 justify-content-center">
+        <div class="col-7 text-center h-i" style="margin-left: -80px ; z-index:200"><div class="p-5 text-box">
+          <b class="color-orange fw-bolder">تحقیق در محیط واقعی</b>
+          <h3 class=" fw-bolder">مطالعات میدانی</h3>
+          <p class="text-justify m-0 fs-26">
+            علاوه بر بررسی‌های آزمایشگاهی، محصولات کوپابی در شرایط واقعی زنبورداری نیز مورد ارزیابی قرار می‌گیرند. نتایج این مطالعات، اطلاعات ارزشمندی درباره نحوه مصرف، پذیرش محصول توسط کلنی و عملکرد آن در شرایط مختلف فراهم می‌کند و نقش مهمی در توسعه و بهبود مستمر محصولات دارد.
+          </p>
+        </div>
+        </div>
+        <div class="col-4 text-end overflow-x-hidden " style="margin-right: -50px">
+          <img src="/img/colab2.png" class="r-48 rounded-start-0 " height="355px" style="margin-right: -100%" alt="">
+        </div>
+      </div>
+    </div>
+
+
+    <div class="d-flex p-5 my-5 row justify-content-center">
+      <div class="col-10 d-flex justify-content-center r-48 bg-orange-30 p-5">
+      <div><b class="color-orange">گزارش مطالعات میدانی</b> <p class="m-0 fw-bold pe-3">برای آشنایی بیشتر با نتایج مطالعات میدانی، می‌توانید گزارش کامل این بررسی‌ها را دانلود و مطالعه کنید.</p></div>
+      <div class="btn-orange rounded rounded-pill py-2 px-3" style="width:350px">دانلود گزارش</div>
+    </div>
+    </div>
+
+
+    </div>
 </template>
 <script>
 

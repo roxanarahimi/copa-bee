@@ -310,12 +310,19 @@ body {
     width: max-content;
 }
 
+.fs-12 {
+    font-size: 12px !important;
+}
 .fs-13 {
     font-size: 13px !important;
 }
 
 .fs-15 {
     font-size: 15px !important;
+}
+
+.fs-19 {
+    font-size: 19px;
 }
 
 .fs-20 {
@@ -362,6 +369,18 @@ body {
     border-radius: 12px;
     padding: 20px;
     color: white;
+    text-align:center;
+    font-weight: bold;
+}
+
+
+.btn-blue {
+    background-color: #114C5A;
+    border-radius: 12px;
+    padding: 20px;
+    color: white;
+    text-align:center;
+    font-weight: bold;
 }
 
 .bg-ggray {
@@ -400,4 +419,21 @@ body {
 }
 .bg-gray{
     background-color: rgba(217, 217, 217, 0.24);
+}
+.c-box{
+    background: #FFFFFF;
+    border: 1.38px solid #EAE5DF;
+    border-radius: 12px;
+
+}
+.border-orange{
+    border: 1px solid #F9C281;
+}
+.c-input{
+    font-size: 12px !important;
+    padding: 15px !important;
+}
+.c-form label{
+    font-size: 14px;
+    font-weight: bold;
 }
