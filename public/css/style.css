@@ -24,7 +24,7 @@ body {
     width: 5px;
     height: 0px;
     cursor: pointer !important;
-    background-color: gray !important;
+    background-color: transparent !important;
 }
 
 .text-box {
@@ -42,7 +42,7 @@ body {
 
 /* Handle */
 ::-webkit-scrollbar-thumb {
-    background: dimgray;
+    background: rgba(105, 105, 105, 0.48);
     border-radius: 5px;
     cursor: pointer !important;
 
@@ -50,7 +50,7 @@ body {
 
 /* Handle on hover */
 ::-webkit-scrollbar-thumb:hover {
-    background: darkgray;
+    background: rgba(169, 169, 169, 0.14);
     cursor: pointer !important;
 }
 
@@ -284,6 +284,7 @@ body {
     background-color: #FF9832;
 }
 
+
 .bg-orange-30 {
     background-color: rgba(255, 152, 50, 0.1);
 }
@@ -310,6 +311,9 @@ body {
     width: max-content;
 }
 
+.fs-0 {
+    font-size: 0 !important;
+}
 .fs-12 {
     font-size: 12px !important;
 }
@@ -436,4 +440,7 @@ body {
 .c-form label{
     font-size: 14px;
     font-weight: bold;
+}
+.min-vh-20{
+    min-height: 20vh;
 }
