@@ -1,10 +1,10 @@
 <template>
-<div class="container-fluid p-0 m-0 color-blue overflow-x-hidden">
+<div class="container-fluid p-0 m-0 color-blue overflow-x-hidden color-blue">
   <div class="w-100 position-relative">
     <img src="/img/faq.png" class="w-100" alt="">
-    <div class="position-absolute" style="bottom: 40%; right:5%">
+    <div class="position-absolute px-5 pt-3" style="top: 0%; right:0%">
       <div class="position-relative">
-        <img src="/img/faq-frame.png" alt="">
+        <img src="/img/faq-frame.png" class="img-fluid" alt="">
         <div class="position-absolute w-100 text-center p-3 top-0-right-0 h-100 d-grid">
           <h1 class="color-orange fw-bolder align-self-center">پرسش های شما</h1>
         </div>
@@ -33,11 +33,11 @@
                 <div v-for="faq in item.items" class="">
                   <div class="mb-3">
                     <div class="d-flex justify-content-between w-100 border rounded py-1 px-3 cursor" :class="{'bg-gray border-0 rounded-bottom-0':faq.id===question?.id}" @click="setQuestion(faq.id)">
-                      <p class="m-0">{{ faq.question }}</p>
+                      <p class="m-0 fw-bolder f-19">{{ faq.question }}</p>
                       <i class="bi bi-chevron-down" :class="{'bi-chevron-up':faq.id===question?.id,'bi-chevron-down':faq.id!==question?.id}"></i>
                     </div>
                     <div class="" :class="{'h-0':faq.id!==question?.id,'p-3 bg-gray':faq.id===question?.id}" :id="'answer-'+question?.id">
-                      <p class="text-justify" :class="{'h-0 opacity-0 fs-0':faq.id!==question?.id,'opacity-1':faq.id===question?.id}" >{{ faq.answer }}</p>
+                      <p class="text-justify " :class="{'h-0 opacity-0 fs-0':faq.id!==question?.id,'fs-13 opacity-1':faq.id===question?.id}" >{{ faq.answer }}</p>
                     </div>
                   </div>
                 </div>

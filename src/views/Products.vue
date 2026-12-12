@@ -1,21 +1,26 @@
 <template>
-  <div class="container-fluid px-0 home color-blue">
+  <div class="container-fluid px-0 m-0 home color-blue">
     <div class="position-relative banner">
       <img src="/img/pbanner.png" width="100%" alt="">
-      <div class="row position-absolute h-100 d-grid h-100 text-light justify-content-center" style="top: 0; left: 0;">
+      <div class="row p-0 m-0 position-absolute h-100 d-grid text-light justify-content-center" style="top: 0; left: 0;">
         <div class="align-self-center text-center">
-          <img src="/img/ptxt.png " class="mx-auto" alt="">
-          <div class="position-relative text-center" style="width: max-content ">
-            <img src="/img/p1.png" style="opacity:0.8" alt="">
-            <div class="position-absolute w-100 text-center py-5 h-100 d-grid" style="top:0; left:0">
-              <h1 class="align-self-start" style=" color:#00718A;font-size: 38px">خـوراک آمـاده زنبـورعـسـل</h1>
-              <h3 class="align-self-start mx-auto" style="width:80%; color:#00718A;font-size: 33px">تغـذیـه‌ای مـطمئـن
-                برای روزهـایـی که طـبیعت پـاسخـگوی نیـاز کلنـی نیست.</h3>
-              <p class="align-self-center m-0 mx-auto" style="width:90%;color:#713900;font-size: 23px">
-                کوپابی یک خوراک نیمه‌جامد و آماده مصرف است که برای تأمین انرژی زنبورعسل در دوره‌های کمبود شهد طراحی شده؛
-                بدون نیاز به رقیق‌سازی، با ماندگاری بالا و فرمولی ایمن برای سلامت کلنی.
-              </p>
-              <img class="align-self-end mx-auto" src="/img/txtt.png" alt="">
+          <div class="row justify-content-end text-end  h-i">
+            <div class=" d-none d-md-block" >
+              <img src="/img/ptxt.png " class="col-6 " style="" alt="">
+            </div>
+            <div class="col-6 text-center max--content py-5" style="background: url('/img/p1.png') center center no-repeat; background-size: 100% 100%;">
+              <div class="w-100 text-center d-grid  h-100  top-0-left-0" >
+                <div class="w-100  h-100 d-grid ">
+                  <h1 class="align-self-start" style=" color:#00718A;font-size: 38px">خـوراک آمـاده زنبـورعـسـل</h1>
+                  <h3 class="align-self-start mx-auto mb-5" style="width:80%; color:#00718A;font-size: 33px">تغـذیـه‌ای مـطمئـن
+                    برای روزهـایـی که طـبیعت پـاسخـگوی نیـاز کلنـی نیست.</h3>
+                  <p class="align-self-center m-0 mx-auto mb-5" style="width:90%;color:#713900;font-size: 23px">
+                    کوپابی یک خوراک نیمه‌جامد و آماده مصرف است که برای تأمین انرژی زنبورعسل در دوره‌های کمبود شهد طراحی شده؛
+                    بدون نیاز به رقیق‌سازی، با ماندگاری بالا و فرمولی ایمن برای سلامت کلنی.
+                  </p>
+                  <img class="align-self-end mx-auto" src="/img/txtt.png" alt="">
+                </div>
+              </div>
             </div>
           </div>
         </div>

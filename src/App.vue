@@ -3,17 +3,41 @@
     <nav-bar />
     <router-view/>
     <the-footer />
-  </div>
+   <loader v-if="isLoading"/>
+ </div>
 
 </template>
 
 <script>
 import NavBar from "@/components/TheNav.vue";
 import TheFooter from "@/components/TheFooter.vue";
+import Loader from "@/components/Loader";
+
 export default{
   components:{
     TheFooter,
-    NavBar,
+    NavBar,Loader
+  },
+  data() {
+    return {
+      isLoading: true,
+    };
+  },
+  mounted() {
+    this.isLoading = true;
+    document.getElementById('body').classList.add('stop-scrolling');
+
+    document.querySelector('.loader-wrapper')?.classList.add('opacity-1')
+    document.onreadystatechange = () => {
+      if (document.readyState === 'complete') {
+        this.isLoading = false;
+        document.getElementById('body').classList.remove('stop-scrolling');
+
+      }
+    };
+  },
+  unmounted() {
+    document.querySelector('.loader-wrapper')?.classList.add('opacity-0')
   },
   setup(){
     const cursorShadow = (e) => {
