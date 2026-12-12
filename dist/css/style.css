@@ -113,12 +113,24 @@ body {
         margin-right: -100px !important;
         height: 355px !important;
     }
+    .bottom-40-right-20{
+        right: 20%;
+        bottom: 40%;
+
+    }
 }
 .w-i{
     width: inherit !important;
 }
 @media (max-width: 700px) {
-    .r-48-r-b-0{
+    .bottom-40-right-20{
+    bottom: 0 ;
+    right: 0 ;
+    }
+    .w--75{
+        width: 75% !important;
+    }
+  .r-48-r-b-0{
         border-radius: 48px 48px 0 0 !important;
     }
 
