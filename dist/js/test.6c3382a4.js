@@ -1,0 +1,2 @@
+"use strict";(self["webpackChunkcopa_bee"]=self["webpackChunkcopa_bee"]||[]).push([[255],{3617:function(n,e,r){r.r(e),r.d(e,{default:function(){return b}});var u=r(6768);function o(n,e,r,o,t,c){const d=(0,u.g2)("about");return(0,u.uX)(),(0,u.CE)("div",null,[(0,u.bF)(d),e[0]||(e[0]=(0,u.Lk)("div",{class:"w-100 vh-100 bg-info border border-dark rounded rounded-3"},null,-1))])}var t=r(7168),c=(0,u.pM)({components:{About:t.A}}),d=r(1241);const a=(0,d.A)(c,[["render",o]]);var b=a}}]);
+//# sourceMappingURL=test.6c3382a4.js.map

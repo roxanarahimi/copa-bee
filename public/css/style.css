@@ -56,7 +56,7 @@ body {
 
 .ffaq {
     position: relative;
-    isolation: isolate;
+    /*isolation: isolate;*/
 }
 
 .ffaq::before {
@@ -605,4 +605,7 @@ width: 88%;
 
 a{
     text-decoration: none !important;
+}
+.scroll-snap-always{
+    scroll-snap-align: start !important;
 }

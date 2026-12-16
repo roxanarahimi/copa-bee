@@ -1,8 +1,6 @@
 <template>
 <div class="container-fluid p-0 m-0">
-  <div class="w-100">
-    <img src="/img/about-0.png" class="w-100" alt="">
-  </div>
+  <about-banner />
 
   <div class="w-100 position-relative" v-if="slide" >
     <img :src="slide.image" class="w-100" alt="">
@@ -34,8 +32,10 @@
 </template>
 <script>
 import {onBeforeMount, ref} from "vue";
+import AboutBanner from "@/components/AboutBanner.vue";
 
 export default {
+  components: {AboutBanner},
   setup(){
     const slides = [
       {id:1,image:'/img/about-1.png', title: 'از ایده تا آینده',text:''},

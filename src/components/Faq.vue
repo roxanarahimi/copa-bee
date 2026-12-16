@@ -1,5 +1,5 @@
 <template>
-  <div class="ffaq"><!--   @mousemove="cursorShadow($event)"-->
+  <div class="ffaq bg-light pt-5"><!--   @mousemove="cursorShadow($event)"-->
 
     <div class="w-100 " style="top: 0; right: 0;">
       <h1 class="w-100 mb-5 text-center">سـوالات مـتـداول</h1>

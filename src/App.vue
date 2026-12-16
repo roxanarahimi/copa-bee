@@ -1,5 +1,5 @@
 <template >
- <div class="container-fluid overflow-x-hidden position-relative w-100 p-0 m-0" ><!-- @mousemove="cursorShadow($event)"-->
+ <div class=" overflow-x-hidden w-100" ><!-- @mousemove="cursorShadow($event)"-->
     <nav-bar />
     <router-view/>
     <the-footer />
