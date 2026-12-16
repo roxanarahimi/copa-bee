@@ -1,14 +1,14 @@
 <template>
-  <div ref="wrapper" class="sections-wrapper mb-5 p-5">
+  <div ref="wrapper" class="sections-wrapper mb-5 p-3">
    <div v-for="(item, index) in slides" :key="index"  class="section-slot">
     <div class="section d-grid">
-      <div class="position-relative align-self-center">
+      <div class="position-relative align-self-center ">
         <img :src="item.image" class="d-none d-md-block mx-auto" width="80%" alt="">
         <img :src="item.imageM" class="d-md-none" width="100%" alt="">
         <div class="row position-absolute row h-100 d-grid " style="top: 0; right: 0; background: rgba(255,255,255,0.2)">
           <div class="about row align-self-center col-md-8 mx-auto">
             <div class="col-md-8 text-center " >
-              <p class="text-justify fs--12 mt-3">
+              <p class="text-justify fs--12 mt-3 p-2">
                 {{ item.text }}
               </p>
             </div>

@@ -2,29 +2,7 @@
 <div class="container-fluid p-0 m-0">
   <about-banner />
 <about-caroucel />
-<!--  <div class="w-100 position-relative" v-if="slide" >-->
-<!--    <img :src="slide.image" class="w-100" alt="">-->
-<!--    <div class=" w-100 h-100 position-absolute top-0-right-0">-->
-<!--      <div class="row w-100 h-100">-->
-<!--        <div class="col-9 h-100 white-fade">-->
-<!--          <p class="m-0">{{slide.text}}</p>-->
-<!--        </div>-->
-<!--      </div>-->
-<!--    </div>-->
-<!--    <div class="d-flex justify-content-center flex-row-reverse position-absolute bottom-0-right-0 pb-2 w-100">-->
-<!--      <div v-for="(item,index) in slides" class="position-relative cursor" @click="findSlide(index+1)" >-->
-<!--        <img v-if="parseInt(index)+1 === parseInt(slide.id)"  src="/img/Polygono.png" alt="">-->
-<!--        <img  v-else src="/img/Polygonw.png" alt="">-->
-<!--        <div class="position-absolute top-0-right-0 text-center h-100 d-grid w-100">-->
-<!--          <p class="mt-2 align-self-center">{{index+1}}</p>-->
-<!--        </div>-->
-<!--      </div>-->
-
-<!--    </div>-->
-
-<!--  </div>-->
-
-  <div style="background-image: url('/img/about-bee-bg.png')">
+  <div class="bg-white" style="background-image: url('/img/about-bee-bg.png')">
     <img src="/img/about.png" class="w-100" alt="">
   </div>
 

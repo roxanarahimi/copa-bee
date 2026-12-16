@@ -2,11 +2,11 @@
   <div ref="wrapper" class="sections-wrapper mb-5">
     <div v-for="(item, index) in texts" :key="index" class="section-slot">
       <div class="section">
-        <div class="position-relative">
+        <div class="position-relative ">
           <img src="/img/about-0.png" class="mx-auto d-none d-md-block" width="100%" alt="">
           <img src="/img/about-0M.png" class="mx-auto d-md-none" width="100%" alt="">
           <div class="row position-absolute row h-100 d-grid " style="top: 0; right: 0">
-            <div class="about position-relative align-self-center col-12 p-3 mx-auto">
+            <div class="about position-relative align-self-center col-12 p-3 ps-md-5 ms-md-5 mx-auto">
               <img src="/img/about-frame.png"  v-if="index==0" class="h-100" style="opacity: 0.85;width: 90%" alt="">
               <img src="/img/about-frame2.png" v-if="index==1" class="w-100  d-none d-md-block h-100" style="opacity: 0.85" alt="">
               <img src="/img/about-frame2M.png" v-if="index==1" class="w-100 d-md-none h-100" style="opacity: 0.85" alt="">
