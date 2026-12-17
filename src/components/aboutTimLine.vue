@@ -555,7 +555,7 @@ onBeforeUnmount(() => {
   position: relative;
   width: 100%;
   max-width: 1234px;
-  height:1200px;
+  min-height:1200px;
   aspect-ratio: 1234 / 2034;
   margin: 0 auto;
   container-type: inline-size;
