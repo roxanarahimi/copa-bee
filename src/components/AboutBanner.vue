@@ -14,7 +14,7 @@
                 <small class="color-orange">درباره کوپابی</small>
                 <h2 class="fw-bolder fs--16" >ایده‌ای برای حمایت از زنبورها</h2>
                 <h2 class="fw-bolder fs--16" >در دنیای امروز</h2>
-                <p class="pe-5 fs--12 text-justify">{{ item }}</p>
+                <p class="pe-5 fs--14 text-justify">{{ item }}</p>
               </div>
             </div>
 

@@ -95,7 +95,18 @@ body {
     background-size: 100% 100% !important;
 }
 
-@media (min-width: 700px) {
+.pt-300{
+    padding-top:50px;
+    margin-bottom: 0px;
+
+
+}@media (min-width: 700px) {
+
+    .pt-300{
+        padding-top:350px;
+        padding-bottom: -200px;
+
+    }
     .h100 {
         height: 100% !important;
     }

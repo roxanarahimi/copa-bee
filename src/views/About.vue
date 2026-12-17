@@ -2,9 +2,8 @@
 <div class="container-fluid p-0 m-0">
   <about-banner />
 <about-caroucel />
-  <div class="bg-white" style="background-image: url('/img/about-bee-bg.png')">
-    <img src="/img/about.png" class="w-100" alt="">
-  </div>
+
+  <about-tim-line />
 
 </div>
 </template>
@@ -12,9 +11,10 @@
 import {onBeforeMount, ref} from "vue";
 import AboutBanner from "@/components/AboutBanner.vue";
 import AboutCaroucel from "@/components/AboutCaroucel.vue";
+import AboutTimLine from "@/components/aboutTimLine.vue";
 
 export default {
-  components: {AboutCaroucel, AboutBanner},
+  components: {AboutTimLine, AboutCaroucel, AboutBanner},
   setup(){
     const slides = [
       {id:1,image:'/img/about-1.png', title: 'از ایده تا آینده',text:''},

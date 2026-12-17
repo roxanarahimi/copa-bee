@@ -1,19 +1,18 @@
 <template>
 <div>
-  <about/>
+  <about-tim-line />
 
-  <div class="w-100 vh-100 bg-info border border-dark rounded rounded-3">
 
-  </div>
 </div>
 </template>
 <script>
 
 import {defineComponent} from "vue";
 import About from "@/components/About.vue";
+import AboutTimLine from "@/components/aboutTimLine.vue";
 
 export default defineComponent({
-  components: {About}
+  components: {AboutTimLine, About}
 })
 </script>
 
