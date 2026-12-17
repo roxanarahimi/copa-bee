@@ -1,8 +1,8 @@
 <template>
-  <div  class=" px-md-5 ">
+  <div  class="px-md-5 ">
     <div v-if="slide" class="slide position-relative px-md-5"  >
-      <img :src="slide.image" class="w-100 fadee d-none d-md-block" alt="">
-      <img :src="slide.imageM" class="w-100 fadee d-md-none" alt="">
+      <img :src="slide.image" class="w-100 fadee0 d-none d-md-block" alt="">
+      <img :src="slide.imageM" class="w-100 fadee1 d-md-none" alt="">
 
       <div class="row p-0 m-0  position-absolute top-0-right-0 w-100 h-100 px-md-5">
         <div class="col-12 col-md-6 h-100 d-grid white-gradient">
@@ -44,12 +44,14 @@ export default {
     const slide = ref()
     const findSlide = (index) => {
       document.querySelector('.fadee2').style.opacity = 0
-      document.querySelector('.fadee').style.opacity = 0
+      document.querySelector('.fadee0').style.opacity = 0
+      document.querySelector('.fadee1').style.opacity = 0
      setTimeout(()=>{
        slide.value = slides.find((element) => {
          return element.indexx === index
        });
-       document.querySelector('.fadee').style.opacity = 1
+       document.querySelector('.fadee0').style.opacity = 1
+       document.querySelector('.fadee1').style.opacity = 1
        document.querySelector('.fadee2').style.opacity = 1
      },1000)
     }

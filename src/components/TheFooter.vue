@@ -1,5 +1,5 @@
 <template>
-  <footer class="footerbg w-100 p-0 m-0">
+  <footer class="footerbg w-100 m-0">
     <div class="text-light w-100 p-md-5">
       <div class="row justify-content-between w-100 h-100 px-md-5" style="top:0; right:0">
         <div class="col-md-6 text-center d-grid h-100 position-relative">

@@ -15,19 +15,19 @@
             <a class="nav-link" :class="{'active':$route.path == '/'}" aria-current="page" href="/">خانه</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="/products">محصولات</a>
+            <a class="nav-link" :class="{'active':$route.path == '/products'}" href="/products">محصولات</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="/about">درباره ما</a>
+            <a class="nav-link" :class="{'active':$route.path == '/about'}" href="/about">درباره ما</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="/articles">مقالات</a>
+            <a class="nav-link" :class="{'active':$route.path == '/articles'}" href="/articles">مقالات</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="/new">تازه‌های زنبورداری</a>
+            <a class="nav-link" :class="{'active':$route.path == '/new'}" href="/new">تازه‌های زنبورداری</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="/faq">سوالات متداول</a>
+            <a class="nav-link" :class="{'active':$route.path == '/faq'}" href="/faq">سوالات متداول</a>
           </li>
           <li class="nav-item dropdown">
             <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">

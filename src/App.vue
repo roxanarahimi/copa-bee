@@ -2,7 +2,9 @@
  <div class=" overflow-x-hidden w-100" ><!-- @mousemove="cursorShadow($event)"-->
     <nav-bar />
     <router-view/>
-    <the-footer />
+   <div  class="p-3 " >
+     <the-footer/>
+   </div>
    <loader v-if="isLoading"/>
  </div>
 

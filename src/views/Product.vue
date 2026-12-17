@@ -20,7 +20,10 @@
           </div>
           <hr>
           <div class="d-flex justify-content-between my-3">
-            <div class="btn-orange w-100 text-center">تماس با فروش
+            <div class="btn-orange w-100 text-center me-3">استعلام، مشاوره و خرید
+              <i class="bi bi-telephone"></i>
+            </div>
+             <div class=" btn-gray w-100 text-center">تماس با فروش
               <i class="bi bi-telephone"></i>
             </div>
             <!--       <div class="btn-white"></div>-->
@@ -63,7 +66,7 @@
 
 
     <div class="row r-28 overflow-hidden px-5 m-0 mb-md-5 ">
-      <div class="col-md-4 bg-blue text-white py-2 px-4 text-justify px-md-5 r-28-r-b-0">
+      <div class="col-md-4 bg-blue text-white py-2 px-4 text-justify p-md-5 r-28-r-b-0">
         <div class="text-end"><img src="/img/chat.png" alt=""></div>
         <h3 class="fw-bold">استعلام و مشاوره خرید</h3>
         <p class="m-0">
@@ -129,8 +132,8 @@ export default {
         id: 2,
         label: 'خوراک آماده زنبورعسل',
         image: '/img/590g.png',
-        title: 'محصـول 590 گـرمی',
-        weight: '590',
+        title: 'محصـول 490 گـرمی',
+        weight: '490',
         subTitle: 'مناسب برای کندوهای ضعیف، برگرفته‌شـده و کمتر از ۵ قاب',
         text: 'خوراک کمکی نیمه‌جامد و آماده مصرف برای تغذیه زنبورعسل در دوره‌های کمبود شهد؛ بدون نیاز به افزودن آب یا رقیق‌سازی.',
         texture: 'نیمه جامد'

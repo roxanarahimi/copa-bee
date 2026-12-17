@@ -1,7 +1,9 @@
 <template>
   <div class="container-fluid p-0 m-0">
     <about-banner/>
-    <about-caroucel/>
+    <div>
+      <about-caroucel/>
+    </div>
     <about-tim-line/>
 
   </div>

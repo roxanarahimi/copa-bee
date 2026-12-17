@@ -178,7 +178,7 @@ const events = [
     yearY: -82,
 
     contentX: 0,
-    contentY: -110,
+    contentY: -20,
     contentWidth: 790,
     align: 'right',
 
@@ -199,7 +199,7 @@ const events = [
     yearY: -35,
 
     contentX: 0,
-    contentY: -100,
+    contentY: -50,
     contentWidth: 660,
     align: 'right',
 
@@ -555,6 +555,7 @@ onBeforeUnmount(() => {
   position: relative;
   width: 100%;
   max-width: 1234px;
+  height:1200px;
   aspect-ratio: 1234 / 2034;
   margin: 0 auto;
   container-type: inline-size;

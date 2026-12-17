@@ -20,7 +20,7 @@
 
     <div class="text-center p-5 my-5">
       <h1 class="color-orange fs-52 fw-bold">همراهان مسیر کوپابی</h1>
-      <b class="fs-26">پشتوانه‌ای از دانش، تجربه و همکاری</b>
+      <b class="fs-26 mb-5 d-block">پشتوانه‌ای از دانش، تجربه و همکاری</b>
       <div class="bg-orange-30 row flex-row-reverse justify-content-center d-flex p-4 mb-5">
         <div class="col-md-5 h-i bg-white my-3 rounded rounded-2">
           <div class="h100 d-grid">
@@ -130,21 +130,22 @@
         <img src="/img/beeo.png" alt="">
       </h3>
       <h1 class=" fw-bolder">پژوهش و ارزیابی در کوپابی</h1>
-      <div class="col-md-3 px-3 h-i mb-3"><div class=" text-box bg-gray p-5"><h3 class="fw-bold color-orange mb-4">آنالیز ترکیب خوراک</h3><p class="m-0 text-justify fs-19">فرمولاسیون محصولات کوپابی بر پایه بررسی دقیق ترکیبات و کنترل مستمر شاخص‌های کیفی توسعه یافته است. آنالیزهای تخصصی انجام‌شده، امکان ارزیابی ویژگی‌های فیزیکی و شیمیایی محصول را فراهم می‌کنند تا کیفیت و یکنواختی محصول در هر مرحله از تولید حفظ شود.</p></div></div>
-      <div class="col-md-3 px-3 h-i mb-3"><div class=" text-box bg-orange-30 mt-md-5 p-5"><h3 class="fw-bold color-orange mb-4">مجوزها و تأییدیه‌ها</h3><p class="m-0 text-justify fs-19">محصولات کوپابی مطابق با الزامات و استانداردهای مرتبط تولید و عرضه می‌شوند. دریافت مجوزها و تأییدیه‌های لازم، بخشی از تعهد ما به تولید محصولی قابل اعتماد و منطبق با معیارهای کیفی است.</p></div></div>
-      <div class="col-md-3 px-3 h-i mb-3"><div class=" text-box bg-gray p-5"><h3 class="fw-bold color-orange mb-4">ایمنی و کنترل کیفیت</h3><p class="m-0 text-justify fs-19">کنترل کیفیت در کوپابی تنها به محصول نهایی محدود نمی‌شود. از انتخاب مواد اولیه تا فرآیند تولید، بسته‌بندی و نگهداری، تمامی مراحل تحت پایش و کنترل قرار دارند تا محصولی ایمن، پایدار و سازگار با نیازهای تغذیه‌ای زنبور عسل ارائه شود.</p></div></div>
+      <div class="col-md-3 px-3 h-i mb-3" ><div style="height: 440px" class=" text-box bg-gray p-5"><h3 class="fw-bold color-orange mb-4">آنالیز ترکیب خوراک</h3><p class="m-0 text-justify fs-19">فرمولاسیون محصولات کوپابی بر پایه بررسی دقیق ترکیبات و کنترل مستمر شاخص‌های کیفی توسعه یافته است. آنالیزهای تخصصی انجام‌شده، امکان ارزیابی ویژگی‌های فیزیکی و شیمیایی محصول را فراهم می‌کنند تا کیفیت و یکنواختی محصول در هر مرحله از تولید حفظ شود.</p></div></div>
+      <div class="col-md-3 px-3 h-i mb-3" ><div style="height: 440px" class=" text-box bg-orange-30 mt-md-5 p-5"><h3 class="fw-bold color-orange mb-4">مجوزها و تأییدیه‌ها</h3><p class="m-0 text-justify fs-19">محصولات کوپابی مطابق با الزامات و استانداردهای مرتبط تولید و عرضه می‌شوند. دریافت مجوزها و تأییدیه‌های لازم، بخشی از تعهد ما به تولید محصولی قابل اعتماد و منطبق با معیارهای کیفی است.</p></div></div>
+      <div class="col-md-3 px-3 h-i mb-3" ><div style="height: 440px" class=" text-box bg-gray p-5"><h3 class="fw-bold color-orange mb-4">ایمنی و کنترل کیفیت</h3><p class="m-0 text-justify fs-19">کنترل کیفیت در کوپابی تنها به محصول نهایی محدود نمی‌شود. از انتخاب مواد اولیه تا فرآیند تولید، بسته‌بندی و نگهداری، تمامی مراحل تحت پایش و کنترل قرار دارند تا محصولی ایمن، پایدار و سازگار با نیازهای تغذیه‌ای زنبور عسل ارائه شود.</p></div></div>
     </div>
     </div>
 
 
     <div class="text-center p-3 p-md-5 my-5 ">
       <div class="row flex-row-reverse d-flex p-0 m-0 justify-content-center">
-        <div class="col-md-4 text-end overflow-x-hidden right--50 ">
+        <div class="col-md-5 text-end overflow-x-hidden right--50 ">
           <img src="/img/colab2.png" class="r-48-r-b-0 colab2 w-100">
-        </div> <div class="col-md-7  text-center h-i left--80 top--"><div class="p-3 p-md-5 text-box">
+        </div>
+        <div class="col-md-7  text-center h-i left--80 top--"><div class="p-3 p-md-5 text-box">
           <b class="color-orange fw-bolder">تحقیق در محیط واقعی</b>
           <h3 class=" fw-bolder">مطالعات میدانی</h3>
-          <p class="text-justify m-0 fs-26 fs--20">
+          <p class="text-justify m-0 fs-24 fs--20">
             علاوه بر بررسی‌های آزمایشگاهی، محصولات کوپابی در شرایط واقعی زنبورداری نیز مورد ارزیابی قرار می‌گیرند. نتایج این مطالعات، اطلاعات ارزشمندی درباره نحوه مصرف، پذیرش محصول توسط کلنی و عملکرد آن در شرایط مختلف فراهم می‌کند و نقش مهمی در توسعه و بهبود مستمر محصولات دارد.
           </p>
         </div>
