@@ -141,7 +141,15 @@ body {
 .w-i{
     width: inherit !important;
 }
+
+.white-gradient{
+    background-image: linear-gradient(to left, rgba(255, 255, 255, 0.80) 0%, rgba(255, 255, 255, 0.60) 40%, transparent 100%);
+}
 @media (max-width: 700px) {
+
+    .white-gradient{
+        background-image: radial-gradient(rgba(255, 255, 255, 0.90) 0%, rgba(255, 255, 255, 0.70) 40%, transparent 100%);
+    }
     .bottom-40-right-20{
     bottom: 0 ;
     right: 0 ;
@@ -620,3 +628,27 @@ a{
 .scroll-snap-always{
     scroll-snap-align: start !important;
 }
+
+
+@-webkit-keyframes fade-in {
+    0% {
+        opacity: 0.5;
+        margin-right: -50px;
+    }
+    100% {
+        opacity: 1;
+        margin-right: 0;    }
+
+}
+
+@-webkit-keyframes fade-out {
+
+    0% {
+        opacity: 1;
+        margin-right: 0;    }
+    100% {
+        opacity: 0;
+        margin-right: -50px;
+    }
+}
+
