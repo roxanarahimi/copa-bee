@@ -1,8 +1,9 @@
 
 <template>
-  <div class="row justify-content-center">
-    <section ref="sectionRef" class="timeline-section col-lg-8 pt-300">
-      <div class="timeline-canvas">
+  <div class=" justify-content-center wrapperr">
+    <section ref="sectionRef" class=" timeline-sectionn">
+      <div class="inner ">
+      <div class="timeline-canvas ">
 
         <!-- SVG مسیر -->
         <svg
@@ -33,7 +34,8 @@
 
         <!-- زنبور -->
         <div class="bee" :style="beeStyle">
-          🐝
+<!--          🐝-->
+          <img src="/img/bee.png" class="bee" alt="">
         </div>
 
         <!-- مراحل -->
@@ -88,6 +90,7 @@
 
         </div>
 
+      </div>
       </div>
     </section>
   </div>
@@ -542,24 +545,34 @@ onBeforeUnmount(() => {
 /* =========================================
    GENERAL
 ========================================= */
+.bee{
+  width: 40px;
+  transform: rotate(-45deg) !important;
+  margin-top:-10px;
+}
+.wrapperr{
+  background: url("../../public/img/faqbg.png") center top;
+  background-size: contain;
 
-.timeline-section {
+}
+.timeline-sectionn {
+  background-color: rgba(255, 255, 255, 0.7);
+
   width: 100%;
   position: relative;
-  background: #fff;
   direction: rtl;
   overflow: clip;
 }
-
 .timeline-canvas {
   position: relative;
+
   width: 100%;
-  max-width: 1234px;
-  min-height:1200px;
+  /*max-width: 1234px;*/
+  min-height:800px;
   aspect-ratio: 1234 / 2034;
   margin: 0 auto;
   container-type: inline-size;
-  background: #fff;
+
 }
 
 /* =========================================
@@ -568,6 +581,7 @@ onBeforeUnmount(() => {
 
 .timeline-svg {
   position: absolute;
+
   inset: 0;
   width: 100%;
   height: 100%;
@@ -670,8 +684,8 @@ onBeforeUnmount(() => {
 .node-center {
   width: 25px;
   height: 25px;
+  /*background: #d5d5d5;*/
   border-radius: 50%;
-  background: #d5d5d5;
   transition:
       background .4s ease,
       box-shadow .4s ease;
@@ -789,7 +803,7 @@ onBeforeUnmount(() => {
 
 @media (max-width: 768px) {
 
-  .timeline-section {
+  .timeline-sectionn {
     overflow: hidden;
   }
 
