@@ -549,6 +549,7 @@ onBeforeUnmount(() => {
   width: 40px;
   transform: rotate(-45deg) !important;
   margin-top:-10px;
+  margin-left:-25px;
 }
 .wrapperr{
   background: url("../../public/img/faqbg.png") center top;
